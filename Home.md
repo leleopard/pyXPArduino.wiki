@@ -1,0 +1,7 @@
+# Intro
+pyXPArduino is a GUI written in python that allows you to easily configure inputs and outputs of Arduino boards to control the XPlane flight simulator.
+You can add / remove and configure inputs and outputs of an Arduino board such as switches and potentiometers directly through the pyXPArduino graphical interface without having to perform any programming of the Arduino board.
+pyXPArduino can run on the computer running XPlane or any other computer on your local network. 
+
+
+   
