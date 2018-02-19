@@ -5,6 +5,6 @@ You can add / remove and configure inputs and outputs of an Arduino board such a
 
 pyXPArduino can run on the computer running XPlane or any other computer on your local network. 
 
-![](/images/overall_diagram.png)
+[[/images/overall_diagram.png|ALT TEXT]]
 
    
