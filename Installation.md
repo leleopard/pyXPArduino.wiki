@@ -20,4 +20,4 @@ These steps assume you have python3 and pip3 installed. On windows, you may need
 2. install pyQt5: pip3 install PyQt5
 3. install Serial: pip3 install pyserial
 4. install pyxpudpserver: pip3 install pyxpudpserver
-6. [For linux only] You need to enable your user to write to the USB ports. Do this by typing sudo adduser $USER dialout in a terminal
+6. [For linux only] You need to enable your user to write to the USB ports. Do this by typing 'sudo adduser $USER dialout' in a terminal
